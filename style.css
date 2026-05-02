@@ -1,0 +1,44 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #f4f4f4;
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#result {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.container {
+  background-color: white;
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input {
+  display: block;
+  margin: 8px auto 15px auto;
+}
